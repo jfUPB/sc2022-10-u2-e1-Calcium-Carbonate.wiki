@@ -10,3 +10,7 @@ creamos una variable para el tamaño de arrOut. para definir que tamaño tendrí
 Como no sabia cuales números se iba a repetir, para evitar problemas, y luego de darnos cuenta que si no defines las variables en c, se le asignan valores aleatorios, el arreglo de numero repetidos se llenó con -1, y para saber el tamaño del arreglo final de los repetidos(sin repetir) . //Importante, esta vaina no me estaba funcionando porque no había inicializado el contador y me lo estaba estableciendo con un valor de -9192 o algo así, y mera frustración, tocó hacer debug hasta caer en cuenta y sentirme estúpido mero rato//
 
 Ya frescos pa comparar, utilizamos dos ciclos for para comparar los datos de cada arreglo, para evitar que se repetirian creamos un BOOLEAN (1 o 0) y otro for para comparar si ya es igual para no introducirlo en el arreglo. Si el Boolean toma el valor de 0 mete el valor al arreglo, suma al contador y aumenta el tamaño del arreglo. 
+
+Luego de todo esto, le asignamos el espacio en la memoria al arrOut y lo llenamos con los numeros de Same
+
+xd creo que así fue como el orden de todo, igual habian cosas que no me daban como asignar el espacio de la memoria o cambiar las variables, o introducir los valores, y muchos ; que me tragué 
