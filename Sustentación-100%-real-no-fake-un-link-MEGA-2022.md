@@ -1,7 +1,7 @@
 Buenas!
-En las siguientes lineas vengo a justificar como hice esta vuelta. La verdad la sufri y discuti mucho con otros compañeros. 
+En las siguientes líneas vengo a justificar como hice esta vuelta. La verdad la sufrí y discutí mucho con otros compañeros. 
 
-primero creamos los dos arreglos de tipo char con nombres entry y entry2, ambos de tamaño 14...
+Empezamos con la función get array. Para obtener el tamaño utilizamos un fgets. Luego utilizamos un ciclo for para agregar los elementos del arreglo del tamaño que obtuvimos anteriormente. Como parr->pdata se inicializaba en NULL, utilicé malloc para asignar el bloque(pues si el espacio) a pdata. 
 
 luego ponemos un condicional para usar fgets y si lee algo en el puntero entry, de 5 como maximo numero de caracteres distinto a null.
 
