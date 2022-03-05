@@ -6,3 +6,5 @@ Empezamos con la función getArray. Para obtener el tamaño utilizamos un fgets.
 Ya con los dos arreglos armados...
 
 Seguimos con arrayCommon
+creamos una variable para el tamaño de arrOut. para definir que tamaño tendría, comparamos los dos arreglos y elegimos el mayor tamaño, si son iguales dejamos el de arrIn2. 
+Como no sabia cuales números se iba a repetir, para evitar problemas, y luego de darnos cuenta que si no defines las variables en c, se le asignan valores aleatorios, el arreglo de numero repetidos se llenó con -1, y para saber el tamaño del arreglo final de los repetidos(sin repetir) . //Importante, esta vaina no me estaba funcionando porque no había iniciado el contador y me lo estaba estableciendo con un valor de -9192 o algo así, y mera frustración, tocó hacer debug hasta caer en cuenta y sentirme estúpido mero rato//
